@@ -1,0 +1,121 @@
+SKU_ID,Category,MRP_INR,COGS_INR,Storage_Type
+SKU_0001,Personal Care,563.0,340.46,Ambient
+SKU_0002,Snacks & Beverages,211.0,140.46,Ambient
+SKU_0003,Personal Care,430.0,239.77,Ambient
+SKU_0004,Dairy & Breakfast,152.0,112.09,Cold Chain
+SKU_0005,Snacks & Beverages,117.0,78.33,Ambient
+SKU_0006,Personal Care,93.0,56.87,Ambient
+SKU_0007,Dairy & Breakfast,140.0,113.26,Cold Chain
+SKU_0008,Snacks & Beverages,37.0,24.64,Ambient
+SKU_0009,Dairy & Breakfast,168.0,136.92,Cold Chain
+SKU_0010,Personal Care,275.0,147.5,Ambient
+SKU_0011,Snacks & Beverages,174.0,121.21,Ambient
+SKU_0012,Personal Care,447.0,276.57,Ambient
+SKU_0013,Dairy & Breakfast,94.0,77.75,Cold Chain
+SKU_0014,Snacks & Beverages,195.0,133.79,Ambient
+SKU_0015,Snacks & Beverages,79.0,50.09,Ambient
+SKU_0016,Snacks & Beverages,118.0,74.64,Ambient
+SKU_0017,Dairy & Breakfast,68.0,55.73,Cold Chain
+SKU_0018,Dairy & Breakfast,84.0,65.59,Cold Chain
+SKU_0019,Fresh Produce,42.0,30.68,Cold Chain
+SKU_0020,Snacks & Beverages,194.0,126.66,Ambient
+SKU_0021,Personal Care,425.0,254.78,Ambient
+SKU_0022,Personal Care,611.0,373.21,Ambient
+SKU_0023,Dairy & Breakfast,55.0,42.66,Cold Chain
+SKU_0024,Personal Care,194.0,120.14,Ambient
+SKU_0025,Snacks & Beverages,95.0,61.01,Ambient
+SKU_0026,Dairy & Breakfast,85.0,62.99,Cold Chain
+SKU_0027,Dairy & Breakfast,131.0,95.64,Cold Chain
+SKU_0028,Dairy & Breakfast,161.0,117.64,Cold Chain
+SKU_0029,Personal Care,389.0,225.03,Ambient
+SKU_0030,Dairy & Breakfast,57.0,43.53,Cold Chain
+SKU_0031,Snacks & Beverages,59.0,38.46,Ambient
+SKU_0032,Personal Care,484.0,274.12,Ambient
+SKU_0033,Dairy & Breakfast,76.0,57.36,Cold Chain
+SKU_0034,Snacks & Beverages,134.0,88.45,Ambient
+SKU_0035,Dairy & Breakfast,180.0,136.2,Cold Chain
+SKU_0036,Fresh Produce,88.0,59.41,Cold Chain
+SKU_0037,Dairy & Breakfast,88.0,69.82,Cold Chain
+SKU_0038,Fresh Produce,43.0,30.91,Cold Chain
+SKU_0039,Personal Care,400.0,235.71,Ambient
+SKU_0040,Snacks & Beverages,195.0,127.48,Ambient
+SKU_0041,Snacks & Beverages,205.0,138.79,Ambient
+SKU_0042,Fresh Produce,104.0,75.25,Cold Chain
+SKU_0043,Personal Care,537.0,292.7,Ambient
+SKU_0044,Snacks & Beverages,63.0,39.95,Ambient
+SKU_0045,Personal Care,273.0,150.7,Ambient
+SKU_0046,Fresh Produce,89.0,61.65,Cold Chain
+SKU_0047,Personal Care,144.0,89.86,Ambient
+SKU_0048,Personal Care,307.0,191.47,Ambient
+SKU_0049,Dairy & Breakfast,135.0,108.48,Cold Chain
+SKU_0050,Fresh Produce,141.0,106.84,Cold Chain
+SKU_0051,Snacks & Beverages,73.0,47.27,Ambient
+SKU_0052,Personal Care,401.0,233.77,Ambient
+SKU_0053,Fresh Produce,150.0,114.98,Cold Chain
+SKU_0054,Dairy & Breakfast,166.0,131.69,Cold Chain
+SKU_0055,Dairy & Breakfast,79.0,63.2,Cold Chain
+SKU_0056,Personal Care,592.0,366.28,Ambient
+SKU_0057,Personal Care,587.0,361.06,Ambient
+SKU_0058,Dairy & Breakfast,63.0,51.65,Cold Chain
+SKU_0059,Personal Care,415.0,235.4,Ambient
+SKU_0060,Dairy & Breakfast,133.0,97.16,Cold Chain
+SKU_0061,Personal Care,261.0,151.0,Ambient
+SKU_0062,Snacks & Beverages,170.0,110.91,Ambient
+SKU_0063,Dairy & Breakfast,43.0,33.51,Cold Chain
+SKU_0064,Personal Care,508.0,302.24,Ambient
+SKU_0065,Snacks & Beverages,186.0,122.91,Ambient
+SKU_0066,Personal Care,142.0,80.48,Ambient
+SKU_0067,Snacks & Beverages,78.0,53.74,Ambient
+SKU_0068,Fresh Produce,74.0,56.18,Cold Chain
+SKU_0069,Snacks & Beverages,120.0,79.8,Ambient
+SKU_0070,Dairy & Breakfast,121.0,94.29,Cold Chain
+SKU_0071,Dairy & Breakfast,72.0,56.15,Cold Chain
+SKU_0072,Personal Care,104.0,61.83,Ambient
+SKU_0073,Dairy & Breakfast,179.0,139.08,Cold Chain
+SKU_0074,Fresh Produce,139.0,98.28,Cold Chain
+SKU_0075,Dairy & Breakfast,173.0,132.01,Cold Chain
+SKU_0076,Fresh Produce,146.0,111.89,Cold Chain
+SKU_0077,Dairy & Breakfast,51.0,38.79,Cold Chain
+SKU_0078,Personal Care,567.0,318.48,Ambient
+SKU_0079,Personal Care,299.0,170.27,Ambient
+SKU_0080,Fresh Produce,112.0,81.42,Cold Chain
+SKU_0081,Personal Care,207.0,123.6,Ambient
+SKU_0082,Snacks & Beverages,52.0,35.46,Ambient
+SKU_0083,Fresh Produce,65.0,49.07,Cold Chain
+SKU_0084,Dairy & Breakfast,138.0,105.7,Cold Chain
+SKU_0085,Dairy & Breakfast,82.0,63.3,Cold Chain
+SKU_0086,Fresh Produce,133.0,101.26,Cold Chain
+SKU_0087,Fresh Produce,26.0,19.05,Cold Chain
+SKU_0088,Personal Care,454.0,272.49,Ambient
+SKU_0089,Personal Care,118.0,73.0,Ambient
+SKU_0090,Snacks & Beverages,106.0,67.78,Ambient
+SKU_0091,Snacks & Beverages,175.0,115.99,Ambient
+SKU_0092,Fresh Produce,93.0,64.97,Cold Chain
+SKU_0093,Fresh Produce,133.0,92.44,Cold Chain
+SKU_0094,Fresh Produce,128.0,90.37,Cold Chain
+SKU_0095,Personal Care,273.0,167.29,Ambient
+SKU_0096,Personal Care,211.0,124.97,Ambient
+SKU_0097,Personal Care,562.0,308.78,Ambient
+SKU_0098,Fresh Produce,93.0,68.24,Cold Chain
+SKU_0099,Personal Care,164.0,102.82,Ambient
+SKU_0100,Fresh Produce,65.0,48.72,Cold Chain
+SKU_0101,Snacks & Beverages,120.0,84.53,Ambient
+SKU_0102,Fresh Produce,28.0,21.46,Cold Chain
+SKU_0103,Snacks & Beverages,119.0,83.16,Ambient
+SKU_0104,Dairy & Breakfast,64.0,47.72,Cold Chain
+SKU_0105,Fresh Produce,55.0,37.37,Cold Chain
+SKU_0106,Dairy & Breakfast,132.0,100.06,Cold Chain
+SKU_0107,Personal Care,379.0,225.77,Ambient
+SKU_0108,Dairy & Breakfast,126.0,97.27,Cold Chain
+SKU_0109,Personal Care,407.0,222.17,Ambient
+SKU_0110,Fresh Produce,27.0,18.4,Cold Chain
+SKU_0111,Dairy & Breakfast,53.0,40.34,Cold Chain
+SKU_0112,Fresh Produce,113.0,81.07,Cold Chain
+SKU_0113,Fresh Produce,120.0,90.08,Cold Chain
+SKU_0114,Personal Care,187.0,107.22,Ambient
+SKU_0115,Snacks & Beverages,31.0,22.47,Ambient
+SKU_0116,Personal Care,115.0,65.26,Ambient
+SKU_0117,Fresh Produce,142.0,102.25,Cold Chain
+SKU_0118,Personal Care,459.0,250.75,Ambient
+SKU_0119,Personal Care,619.0,386.52,Ambient
+SKU_0120,Personal Care,418.0,260.84,Ambient

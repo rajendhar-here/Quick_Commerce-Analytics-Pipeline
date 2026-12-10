@@ -1,0 +1,26 @@
+Dark_Store_ID,City,Zone,Monthly_Rent_INR,Rider_Base_Pay_INR
+DS_001,Bengaluru,West,216932,45
+DS_002,Mumbai,East,204879,35
+DS_003,Delhi NCR,Central,139886,40
+DS_004,Hyderabad,East,172498,50
+DS_005,Bengaluru,Central,101023,45
+DS_006,Mumbai,Central,85769,50
+DS_007,Delhi NCR,West,149925,40
+DS_008,Hyderabad,South,90311,50
+DS_009,Bengaluru,Central,170305,40
+DS_010,Mumbai,Central,215608,45
+DS_011,Delhi NCR,East,169478,40
+DS_012,Hyderabad,West,87747,50
+DS_013,Bengaluru,East,152435,45
+DS_014,Mumbai,West,116551,35
+DS_015,Delhi NCR,East,154092,45
+DS_016,Hyderabad,Central,172313,50
+DS_017,Bengaluru,North,153148,40
+DS_018,Mumbai,West,205174,50
+DS_019,Delhi NCR,West,102159,45
+DS_020,Hyderabad,East,165077,35
+DS_021,Bengaluru,West,104457,40
+DS_022,Mumbai,South,137995,40
+DS_023,Delhi NCR,Central,122065,40
+DS_024,Hyderabad,West,96534,50
+DS_025,Bengaluru,West,86016,40
